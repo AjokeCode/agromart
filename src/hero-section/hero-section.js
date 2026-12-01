@@ -1,19 +1,13 @@
 //import Header from '../header/header';
 import "./hero-section.css";
-import hero from "./hero.png";
 import { Link } from "react-router-dom";
-// import AOS from "aos";
-// import "aos/dist/aos.css";
-// import { useEffect } from "react";
+
 
 const Hero = () => {
-  // useEffect(() => {
-  //   AOS.init();
-  // }, []);
+
   return (
     <>
       <section className="hero">
-        {/* <img src={hero} alt='hero' className='hero-img'/> */}
 
         <div className="hero-flex">
           <h1 className="hero-title">Agromart</h1>
