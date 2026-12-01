@@ -1,12 +1,6 @@
 import { UseStore } from "../store/userstore";
 
 const ContactInfo = () => {
-  const { updateFirstname } = UseStore((state) => ({
-    updateFirstname: state.updateFirstname,
-  }));
-  const handleChange = (e) => {
-    e.preventDefault();
-  };
 
   return (
     <div className="ci">
