@@ -113,12 +113,4 @@ const Header = () => {
 
 export default Header;
 
-{
-  /* mobile */
-}
-{
-  /* <div className="header-mobile">
-        <h1 className="header-title-2">Agromart</h1>
-      
-      </div> */
-}
+
