@@ -2,7 +2,6 @@ import ContactInfo from "./contactinfo"
 import OrderSummary from "./ordersummary";
 import "./checkout.css";
 import Footer from "../footer/footer";
-import Header from "../header/header";
 
 const Checkout =()=>{
     return(
