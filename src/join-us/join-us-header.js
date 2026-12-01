@@ -1,4 +1,4 @@
-import img from '../about/Banner.png';
+
 import '../about/about-header.css';
 
 
